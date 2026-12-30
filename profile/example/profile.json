@@ -1,0 +1,255 @@
+{
+  "name": "Alex Example",
+  "firstName": "Alex",
+  "email": "alex@example.com",
+  "phone": null,
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://example.com/alex-on-github"
+    }
+  ],
+  "cv": [
+    {
+      "file": "cv-en.pdf"
+    }
+  ],
+  "languages": [
+    "Portuguese",
+    "English"
+  ],
+  "messageLanguages": [
+    "en",
+    "fr"
+  ],
+  "school": {
+    "name": "Example University",
+    "kind": "university",
+    "finalYear": false,
+    "accepts": [
+      "bachelor",
+      "licence",
+      "bac\\+[23]"
+    ]
+  },
+  "intro": {
+    "en": "I am a second-year data science student at Example University in Portugal.",
+    "fr": "Je suis en deuxième année de science des données à Example University, au Portugal."
+  },
+  "shortIntro": {
+    "en": "I study data science at Example University",
+    "fr": "j’étudie la science des données à Example University"
+  },
+  "availability": {
+    "label": {
+      "en": "from June 2027",
+      "fr": "à partir de juin 2027"
+    },
+    "from": "2027-06",
+    "by": "2027-09",
+    "months": [
+      3,
+      6
+    ]
+  },
+  "agreement": true,
+  "location": {
+    "home": "Portugal",
+    "places": [
+      {
+        "place": "Portugal",
+        "points": 15,
+        "visa": "none"
+      },
+      {
+        "place": "European Union",
+        "points": 12,
+        "visa": "none"
+      },
+      {
+        "place": "Switzerland",
+        "points": 7,
+        "visa": "moderate"
+      },
+      {
+        "place": "United Kingdom",
+        "points": 5,
+        "visa": "sponsor"
+      },
+      {
+        "place": "United States",
+        "points": 3,
+        "visa": "sponsor"
+      },
+      {
+        "place": "Canada",
+        "points": 3,
+        "visa": "sponsor"
+      }
+    ],
+    "remote": 13,
+    "remoteNorthAmerica": 4,
+    "other": {
+      "points": 3,
+      "visa": "hard"
+    }
+  },
+  "skills": {
+    "strong": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "scikit-learn",
+      "Machine Learning"
+    ],
+    "known": [
+      "PyTorch",
+      "Docker",
+      "Statistics",
+      "Data Engineering",
+      "Airflow",
+      "PostgreSQL"
+    ],
+    "key": [
+      "Python",
+      "Pandas",
+      "Machine Learning",
+      "PyTorch",
+      "Data Engineering"
+    ],
+    "patterns": {}
+  },
+  "tracks": [
+    {
+      "id": "ml",
+      "label": "Machine learning",
+      "weights": {
+        "Machine Learning": 4,
+        "Python": 3,
+        "PyTorch": 3,
+        "scikit-learn": 2,
+        "Pandas": 1.5,
+        "Statistics": 1
+      },
+      "titles": [
+        {
+          "match": [
+            "machine learning",
+            "\\bml\\b",
+            "\\bai\\b",
+            "\\bia\\b",
+            "deep learning",
+            "data scien"
+          ],
+          "points": 2.5
+        }
+      ],
+      "subject": {
+        "en": "machine learning",
+        "fr": "machine learning"
+      },
+      "short": {
+        "en": "I built a model that forecasts bike rentals",
+        "fr": "j’ai créé un modèle qui prévoit des locations de vélos"
+      },
+      "proof": {
+        "en": "My most relevant project is a forecast of daily bike rentals, built alone with Python, Pandas and scikit-learn on a public dataset. I compared three models with time-based validation.",
+        "fr": "Mon projet le plus pertinent est une prévision des locations de vélos, réalisée en solo avec Python, Pandas et scikit-learn sur des données publiques. J’y ai comparé trois modèles avec une validation temporelle."
+      }
+    },
+    {
+      "id": "data",
+      "label": "Data engineering",
+      "weights": {
+        "SQL": 3,
+        "Python": 3,
+        "Data Engineering": 3,
+        "PostgreSQL": 2,
+        "Airflow": 2,
+        "Docker": 1
+      },
+      "titles": [
+        {
+          "match": [
+            "data engineer",
+            "\\bdata\\b",
+            "analytics"
+          ],
+          "points": 2.5
+        }
+      ],
+      "subject": {
+        "en": "data engineering",
+        "fr": "data engineering"
+      },
+      "short": {
+        "en": "I co-built a data pipeline with PostgreSQL",
+        "fr": "j’ai coréalisé un pipeline de données avec PostgreSQL"
+      },
+      "proof": {
+        "en": "My most relevant project is a data pipeline built by a team of three with Python and PostgreSQL. I wrote the import step and its data checks.",
+        "fr": "Mon projet le plus pertinent est un pipeline de données réalisé à trois avec Python et PostgreSQL. J’y ai écrit l’étape d’import et ses contrôles."
+      }
+    }
+  ],
+  "roles": {
+    "want": [
+      "\\bdata\\b",
+      "machine learning",
+      "\\bml\\b",
+      "deep learning",
+      "analytics",
+      "research intern"
+    ],
+    "best": [
+      "machine learning",
+      "data scien",
+      "data engineer",
+      "\\bml\\b"
+    ],
+    "focus": [
+      "machine learning",
+      "data scien",
+      "data engineer",
+      "\\bml\\b"
+    ],
+    "less": [
+      "analyst"
+    ],
+    "avoid": [
+      "data ?cent(er|re)",
+      "data entry",
+      "sales"
+    ],
+    "allow": [
+      "data (scien|engineer|analy)",
+      "machine learning"
+    ],
+    "foreign": [
+      "\\bjava\\b(?!script)",
+      "front-?end",
+      "embedded",
+      "\\.net"
+    ],
+    "simplifyCategories": [
+      "Data",
+      "AI"
+    ]
+  },
+  "startups": {
+    "best": [
+      "machine learning",
+      "artificial intelligence",
+      "\\bai\\b",
+      "data"
+    ],
+    "good": [
+      "health",
+      "climate",
+      "fintech"
+    ],
+    "regions": [
+      "Europe"
+    ]
+  }
+}

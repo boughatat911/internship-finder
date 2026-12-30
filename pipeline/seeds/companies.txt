@@ -1,0 +1,350 @@
+# Name|domain|country|job board slugs to try (comma separated, optional)
+# Morocco
+Sofrecom Maroc|sofrecom.com|Morocco|sofrecom
+Cnexia|cnexia.com|Morocco|cnexia
+HPS|hps-worldwide.com|Morocco|hps
+S2M|s2mworldwide.com|Morocco|
+Involys|involys.com|Morocco|
+Obytes|obytes.com|Morocco|obytes
+YouCan|youcan.shop|Morocco|youcan
+Chari|chari.com|Morocco|
+Freterium|freterium.com|Morocco|freterium
+ORA Technologies|ora.ma|Morocco|
+DabaDoc|dabadoc.com|Morocco|dabadoc
+Nucleon Security|nucleon-security.com|Morocco|
+Agenz|agenz.ma|Morocco|
+Yakeey|yakeey.com|Morocco|yakeey
+PayTic|paytic.com|Morocco|paytic
+CloudFret|cloudfret.com|Morocco|
+Dataprotect|dataprotect.ma|Morocco|
+Adria Business & Technology|adria-bt.com|Morocco|
+Finatech|finatechgroup.com|Morocco|
+Munisys|munisys.net.ma|Morocco|
+Genious Communications|genious.net|Morocco|
+N+ONE Datacenters|nplusone.ma|Morocco|
+Nimbleways|nimbleways.com|Morocco|nimbleways
+Berexia|berexia.com|Morocco|
+Xelops Technology|xelops.com|Morocco|
+Norsys Afrique|norsys-afrique.ma|Morocco|
+Neoxia|neoxia.com|Morocco|neoxia
+Omnishore|omnishore.com|Morocco|
+Devoteam|devoteam.com|France|Devoteam
+SQLI|sqli.com|France|sqli
+Capgemini Engineering Maroc|capgemini.com|Morocco|
+CGI Maroc|cgi.com|Morocco|
+Inetum|inetum.com|France|Inetum2,inetum
+ALTEN|alten.com|France|ALTEN,alten
+Expleo|expleo.com|France|ExpleoGroup,expleo
+Akkodis Maroc|akkodis.com|Morocco|Akkodis
+NTT DATA|nttdata.com|Spain|nttdata
+SQORUS Maroc|sqorus.com|Morocco|sqorus
+Docaposte Maroc|docaposte.com|Morocco|docaposte
+AVL Maroc|avl.com|Morocco|
+Leyton|leyton.com|France|leyton
+Intelcia|intelcia.com|Morocco|intelcia
+Safran Engineering Services Maroc|safran-group.com|Morocco|
+Thales|thalesgroup.com|France|
+STMicroelectronics|st.com|France|
+Orange Maroc|orange.ma|Morocco|
+inwi|inwi.ma|Morocco|
+OCP Group|ocpgroup.ma|Morocco|
+Société Générale (SG GSC Morocco)|societegenerale.com|Morocco|
+Restomarket|restomarket.ma|Morocco|
+Permixy|permixy.com|Morocco|
+X-HUB|x-hub.io|Morocco|
+Mubawab|mubawab.ma|Morocco|
+Avito|avito.ma|Morocco|
+WafaCash|wafacash.com|Morocco|
+CBI|cbi.ma|Morocco|
+Archos Technology|archos-technology.com|Morocco|
+Deepecho|deepecho.io|Morocco|
+ATLAN Space|atlanspace.com|Morocco|
+Woliz|woliz.com|Morocco|
+Digitancy|digitancy.com|Morocco|
+Sopra Steria|soprasteria.com|France|SopraSteria1
+Talan|talan.com|France|Talan,talan
+Smartilab|smartilab.ma|Morocco|
+Zenika|zenika.com|France|zenika
+Ippon Technologies|ippon.tech|France|ippon
+Cegedim|cegedim.com|France|cegedim
+Cash Plus|cashplus.ma|Morocco|
+CMI|cmi.co.ma|Morocco|
+Maroc Telecom|iam.ma|Morocco|
+BearingPoint|bearingpoint.com|France|bearingpoint
+OCTO Technology|octo.com|France|octotechnology,octo
+# France
+Scaleway|scaleway.com|France|scaleway
+OVHcloud|ovhcloud.com|France|ovhcloud
+Mistral AI|mistral.ai|France|mistral
+Doctolib|doctolib.fr|France|doctolib
+Qonto|qonto.com|France|qonto
+Alan|alan.com|France|alan
+Swile|swile.co|France|swile
+Pennylane|pennylane.com|France|pennylane
+PayFit|payfit.com|France|payfit
+Spendesk|spendesk.com|France|spendesk
+Algolia|algolia.com|France|algolia
+Dataiku|dataiku.com|France|dataiku
+ContentSquare|contentsquare.com|France|contentsquare
+Back Market|backmarket.com|France|backmarket
+BlaBlaCar|blablacar.com|France|blablacar
+Ledger|ledger.com|France|ledger
+Criteo|criteo.com|France|criteo
+Deezer|deezer.com|France|deezer
+VusionGroup|vusion.com|France|vusiongroup
+Exotec|exotec.com|France|exotec
+Kiln|kiln.fi|France|kiln
+Datadog|datadoghq.com|France|datadog
+GitGuardian|gitguardian.com|France|gitguardian
+Strapi|strapi.io|France|strapi
+Clever Cloud|clever-cloud.com|France|clevercloud,clever-cloud
+Platform.sh / Upsun|upsun.com|France|platformsh,upsun
+Lifen|lifen.fr|France|lifen
+Aircall|aircall.io|France|aircall
+Sekoia.io|sekoia.io|France|sekoia,sekoiaio
+HarfangLab|harfanglab.io|France|harfanglab
+Quarkslab|quarkslab.com|France|quarkslab
+Synacktiv|synacktiv.com|France|synacktiv
+Stormshield|stormshield.com|France|stormshield
+Wallix|wallix.com|France|wallix
+6WIND|6wind.com|France|6wind
+Vates|vates.tech|France|vates
+Koyeb|koyeb.com|France|koyeb
+Qovery|qovery.com|France|qovery
+Kestra|kestra.io|France|kestra
+Ubisoft|ubisoft.com|France|Ubisoft2
+Dassault Systèmes|3ds.com|France|
+Murex|murex.com|France|murex,Murex
+Amadeus|amadeus.com|France|amadeus
+Voodoo|voodoo.io|France|voodoo
+Sorare|sorare.com|France|sorare
+Photoroom|photoroom.com|France|photoroom
+Dust|dust.tt|France|dust
+Nabla|nabla.com|France|nabla
+Gladia|gladia.io|France|gladia
+Hugging Face|huggingface.co|France|huggingface
+Parrot|parrot.com|France|parrot
+Kpler|kpler.com|France|kpler
+Shift Technology|shift-technology.com|France|shifttechnology,shift-technology
+Mirakl|mirakl.com|France|mirakl
+Ankorstore|ankorstore.com|France|ankorstore
+ManoMano|manomano.com|France|manomano
+Believe|believe.com|France|believe
+Brevo|brevo.com|France|brevo,sendinblue
+Agicap|agicap.com|France|agicap
+Joko|joko.com|France|joko
+Leboncoin|leboncoincorporate.com|France|leboncoin
+Veepee|veepee.com|France|veepee
+Yousign|yousign.com|France|yousign
+Pigment|pigment.com|France|pigment
+Zama|zama.ai|France|zama
+Wavestone|wavestone.com|France|Wavestone1
+Hivebrite|hivebrite.io|France|hivebrite
+Akeneo|akeneo.com|France|akeneo
+Fairphone|fairphone.com|Netherlands|fairphone
+XWiki|xwiki.com|France|xwiki
+Linagora|linagora.com|France|linagora
+Smile|smile.eu|France|smile
+Savoir-faire Linux|savoirfairelinux.com|France|savoirfairelinux
+Bootlin|bootlin.com|France|
+Witbe|witbe.net|France|witbe
+Ateme|ateme.com|France|ateme
+Outscale|outscale.com|France|outscale
+Cycloid|cycloid.io|France|cycloid
+SpaceFill|spacefill.fr|France|spacefill
+Theodo|theodo.com|France|theodo
+Pasqal|pasqal.com|France|pasqal
+Alice & Bob|alice-bob.com|France|alicebob,alice-bob
+# Other EU
+N26|n26.com|Germany|n26
+Trade Republic|traderepublic.com|Germany|traderepublicbank,traderepublic
+Celonis|celonis.com|Germany|celonis
+DeepL|deepl.com|Germany|deepl
+GetYourGuide|getyourguide.com|Germany|getyourguide
+HelloFresh|hellofreshgroup.com|Germany|hellofresh
+Delivery Hero|deliveryhero.com|Germany|deliveryhero
+SumUp|sumup.com|Germany|sumup
+Personio|personio.com|Germany|personio
+Camunda|camunda.com|Germany|camunda
+Contentful|contentful.com|Germany|contentful
+n8n|n8n.io|Germany|n8n
+Helsing|helsing.ai|Germany|helsing
+Parloa|parloa.com|Germany|parloa
+Isar Aerospace|isaraerospace.com|Germany|isaraerospace,isar-aerospace
+Tacto|tacto.ai|Germany|tacto
+Flix|flix.com|Germany|flix,flixbus
+Scout24|scout24.com|Germany|Scout24
+Black Forest Labs|bfl.ai|Germany|blackforestlabs
+360dialog|360dialog.com|Germany|360dialog
+F24|f24.com|Germany|f24
+Qdrant|qdrant.tech|Germany|qdrant
+Langfuse|langfuse.com|Germany|langfuse
+Ecosia|ecosia.org|Germany|ecosia
+Mollie|mollie.com|Netherlands|mollie
+Adyen|adyen.com|Netherlands|adyen
+bunq|bunq.com|Netherlands|bunq
+Picnic|picnic.app|Netherlands|picnic
+Optiver|optiver.com|Netherlands|optivereurope,optiver
+IMC Trading|imc.com|Netherlands|imc
+Flow Traders|flowtraders.com|Netherlands|flowtraders
+Channable|channable.com|Netherlands|channable
+MessageBird|bird.com|Netherlands|bird,messagebird
+Backbase|backbase.com|Netherlands|backbase
+Sendcloud|sendcloud.com|Netherlands|sendcloud
+Miro|miro.com|Netherlands|realtimeboardglobal,miro
+TomTom|tomtom.com|Netherlands|tomtom
+DEPT|deptagency.com|Netherlands|dept,deptagency
+Collibra|collibra.com|Belgium|collibra
+Odoo|odoo.com|Belgium|odoo
+Showpad|showpad.com|Belgium|showpad
+Aikido Security|aikido.dev|Belgium|aikido
+Glovo|glovoapp.com|Spain|glovo
+Typeform|typeform.com|Spain|typeform
+Factorial|factorialhr.com|Spain|factorial
+TravelPerk|travelperk.com|Spain|travelperk,perk
+Cabify|cabify.com|Spain|cabify
+Wallapop|wallapop.com|Spain|wallapop
+Landbot|landbot.io|Spain|landbot
+Tinybird|tinybird.co|Spain|tinybird
+Feedzai|feedzai.com|Portugal|feedzai
+OutSystems|outsystems.com|Portugal|outsystems
+Remote|remote.com|Portugal|remotecom,remote
+Talkdesk|talkdesk.com|Portugal|talkdesk
+Critical Software|criticalsoftware.com|Portugal|criticalsoftware
+Bending Spoons|bendingspoons.com|Italy|bendingspoons
+Satispay|satispay.com|Italy|satispay
+Intercom|intercom.com|Ireland|intercom
+Stripe|stripe.com|Ireland|stripe
+Tines|tines.com|Ireland|tines
+Workato|workato.com|United States|workato
+Spotify|spotify.com|Sweden|spotify
+Klarna|klarna.com|Sweden|klarna
+Truecaller|truecaller.com|Sweden|truecaller
+Lovable|lovable.dev|Sweden|lovable
+Voi|voi.com|Sweden|voi
+Pleo|pleo.io|Denmark|pleo
+Trustpilot|trustpilot.com|Denmark|trustpilot
+Unity|unity.com|United States|unity3d
+Too Good To Go|toogoodtogo.com|Denmark|toogoodtogo
+Supercell|supercell.com|Finland|supercell
+Wolt|wolt.com|Finland|wolt
+Aiven|aiven.io|Finland|aiven
+ICEYE|iceye.com|Finland|iceye
+Oura|ouraring.com|Finland|oura
+Bitpanda|bitpanda.com|Austria|bitpanda
+Dynatrace|dynatrace.com|Austria|dynatrace
+JetBrains|jetbrains.com|Czechia|jetbrains
+Productboard|productboard.com|Czechia|productboard
+Apify|apify.com|Czechia|apify
+Mews|mews.com|Czechia|mews
+UiPath|uipath.com|Romania|uipath
+Bitdefender|bitdefender.com|Romania|bitdefender
+Bolt|bolt.eu|Estonia|bolt
+Wise|wise.com|United Kingdom|Wise,wise
+Veriff|veriff.com|Estonia|veriff
+Pipedrive|pipedrive.com|Estonia|pipedrive
+Nord Security|nordsecurity.com|Lithuania|nordsecurity
+Vinted|vinted.com|Lithuania|vinted
+Hostinger|hostinger.com|Lithuania|hostinger
+Printful|printful.com|Latvia|printful
+Infobip|infobip.com|Croatia|infobip
+Infinum|infinum.com|Croatia|infinum
+Allegro|allegro.eu|Poland|Allegro
+DocPlanner|docplanner.com|Poland|docplanner
+Brainly|brainly.com|Poland|brainly
+Netguru|netguru.com|Poland|netguru
+Nokia|nokia.com|Finland|
+Canonical|canonical.com|United Kingdom|canonical
+GitLab|gitlab.com|United States|gitlab
+Automattic|automattic.com|United States|automatticcareers
+Grafana Labs|grafana.com|United States|grafanalabs
+Supabase|supabase.com|United States|supabase
+Zapier|zapier.com|United States|zapier
+Doist|doist.com|Remote|doist
+Deel|deel.com|United States|deel
+Kraken|kraken.com|United States|kraken,krakendigitalassetexchange
+Chainlink Labs|chainlinklabs.com|United States|chainlink-labs,chainlinklabs
+OpenZeppelin|openzeppelin.com|United States|openzeppelin
+Consensys|consensys.io|United States|consensys
+ChainSecurity|chainsecurity.com|Switzerland|chainsecurity
+Proton|proton.me|Switzerland|proton
+Nexthink|nexthink.com|Switzerland|nexthink
+Scandit|scandit.com|Switzerland|scandit
+Infomaniak|infomaniak.com|Switzerland|infomaniak
+Tailscale|tailscale.com|Canada|tailscale
+PostHog|posthog.com|United States|posthog
+Hotjar|hotjar.com|Malta|hotjar
+SafetyWing|safetywing.com|Remote|safetywing
+Sourcegraph|sourcegraph.com|United States|sourcegraph91,sourcegraph
+Prisma|prisma.io|Germany|prisma
+Hasura|hasura.io|United States|hasura
+Cal.com|cal.com|United States|cal
+Appwrite|appwrite.io|Israel|appwrite
+Novu|novu.co|Israel|novu
+Directus|directus.io|United States|directus
+Medusa|medusajs.com|Denmark|medusa,medusajs
+MixRank|mixrank.com|United States|mixrank
+Gordian Software|gordiansoftware.com|United States|gordian,gordiansoftware
+# UK
+Monzo|monzo.com|United Kingdom|monzo
+Starling Bank|starlingbank.com|United Kingdom|starlingbank,starling-bank
+Revolut|revolut.com|United Kingdom|revolut
+Deliveroo|deliveroo.co.uk|United Kingdom|deliveroo
+Cloudflare|cloudflare.com|United States|cloudflare
+Improbable|improbable.io|United Kingdom|improbable
+Graphcore|graphcore.ai|United Kingdom|graphcore
+Darktrace|darktrace.com|United Kingdom|darktrace
+Snyk|snyk.io|United Kingdom|snyk
+GoCardless|gocardless.com|United Kingdom|gocardless
+Checkout.com|checkout.com|United Kingdom|checkout,checkoutcom
+Thought Machine|thoughtmachine.net|United Kingdom|thoughtmachine
+Octopus Energy|octopus.energy|United Kingdom|octoenergy
+Palantir|palantir.com|United States|palantir
+ElevenLabs|elevenlabs.io|United Kingdom|elevenlabs
+Synthesia|synthesia.io|United Kingdom|synthesia
+Codasip|codasip.com|Germany|codasip
+Arm|arm.com|United Kingdom|
+# US
+Affitor|affitor.com|United States|affitor
+SwingVision|swing.vision|United States|swingvision
+Uncountable|uncountable.com|United States|uncountable
+Prior Labs|priorlabs.ai|Germany|prior-labs,priorlabs
+Vercel|vercel.com|United States|vercel
+MongoDB|mongodb.com|United States|mongodb
+Elastic|elastic.co|United States|elastic
+Databricks|databricks.com|United States|databricks
+Figma|figma.com|United States|figma
+Ramp|ramp.com|United States|ramp
+Notion|notion.com|United States|notion
+Replit|replit.com|United States|replit
+Render|render.com|United States|render
+Neon|neon.tech|United States|neondatabase
+Temporal|temporal.io|United States|temporaltechnologies,temporal
+Cockroach Labs|cockroachlabs.com|United States|cockroachlabs
+# Morocco, found by search
+VOID|void.ma|Morocco|
+Novitus|novitus.ma|Morocco|
+Noops|noops.ma|Morocco|
+Ostorlab|ostorlab.co|Morocco|ostorlab
+Harmattan AI|harmattan.ai|Morocco|harmattan-ai,harmattanai
+Saham Bank|sahambank.com|Morocco|
+Bertrandt Maroc|bertrandt.com|Morocco|
+ValueIT|valueit.ma|Morocco|
+Akare Group|akare.ma|Morocco|
+IZEMX|izemx.com|Morocco|
+MBO Services|mboservices.tech|Morocco|
+WafR|wafr.ma|Morocco|
+Weego|weego.ma|Morocco|
+Sowit|sowit.fr|Morocco|
+HYPEO AI|hypeo.ai|Morocco|
+Yassir|yassir.com|Morocco|Yassir
+Payment Center for Africa|payment-center-africa.com|Morocco|
+Leveria|leveria.fr|France|
+EF2 Conseil|ef2conseil.com|Morocco|
+2CA Business|2cabusiness.com|Morocco|
+Boitify|boitify.com|Morocco|
+Koul|koul.io|France|
+Ohana Entreprise|ohanaentreprise.com|France|
+Itron|itron.com|France|
+Enakl|enakl.com|Morocco|
+OCP Maintenance Solutions|ocpms.com|Morocco|

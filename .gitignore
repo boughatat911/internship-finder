@@ -1,0 +1,17 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+
+# Private: your profile, collected contacts, applications and documents
+/profile/*
+!/profile/example/
+/data/
+/exports/
+/backups/
+.env*
+*.pdf
+*.doc
+*.docx
+.claude/settings.local.json
